@@ -1,4 +1,4 @@
-# 🏭 Manufacturing Unit Analysis
+# Manufacturing Unit Analysis
 
 ### 📊 Overview
 Analyzed data from a manufacturing unit to evaluate **production efficiency, downtime causes, and output quality** through Power BI dashboards.
